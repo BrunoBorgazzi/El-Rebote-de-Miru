@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Miru - Parque Pachinko</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <canvas id="gameCanvas" aria-label="Juego de Miru"></canvas>
+
+    <section id="menuScreen" class="overlay visible">
+      <h1>Miru: Parque Pachinko</h1>
+      <p>Recolecta las 25 galletas-hueso antes de quedarte sin pelotas.</p>
+      <button id="playBtn" class="btn primary">Play</button>
+      <button id="settingsBtn" class="btn ghost">Configuracion</button>
+    </section>
+
+    <section id="settingsPanel" class="panel hidden">
+      <h2>Configuracion</h2>
+      <button id="musicToggle" class="btn">Musica: ON</button>
+      <button id="sfxToggle" class="btn">SFX: ON</button>
+      <button id="closeSettingsBtn" class="btn ghost">Cerrar</button>
+    </section>
+
+    <section id="hud" class="hud hidden">
+      <div>Puntaje: <span id="scoreValue">0</span></div>
+      <div>Pelotas: <span id="ballsValue">0</span></div>
+      <div>Galletas: <span id="bonesValue">0 / 25</span></div>
+      <div>x<span id="multiplierValue">1</span></div>
+    </section>
+
+    <section id="resultScreen" class="overlay hidden">
+      <h2 id="resultTitle">Resultado</h2>
+      <p id="resultText"></p>
+      <button id="restartBtn" class="btn primary">Jugar de nuevo</button>
+      <button id="backToMenuBtn" class="btn ghost">Menu</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
